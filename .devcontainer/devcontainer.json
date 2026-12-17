@@ -1,0 +1,22 @@
+{
+  "name": "QA Sandbox",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "pwuser",
+
+  "features": {
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
+  },
+
+  "postCreateCommand": "npm install",
+
+  "forwardPorts": [9323],
+  "portsAttributes": { "9323": { "label": "Playwright Report" } },
+
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-playwright.playwright"]
+    }
+  },
+
+  "hostRequirements": { "memory": "4gb" }
+}

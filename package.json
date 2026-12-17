@@ -1,0 +1,12 @@
+{
+  "name": "qa-sandbox",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui-host=0.0.0.0 --ui-port=9323",
+    "report": "playwright show-report --host 0.0.0.0 --port 9323"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
